@@ -16,3 +16,24 @@ vue --version
   - バージョンが表示されれば、Vue.jsのインストールが正常に完了しています。
 
 ![image](https://github.com/JungSungHo/Vue-Tutorial/assets/54012726/399b9d62-e3d3-4773-8f71-79f585544c7d)
+
+## プロジェクトの作成と起動
+以下コマンドを実行しプロジェクトを作成します。※プロジェクト名は任意です。
+```
+vue create プロジェクト名
+```
+途中で「Please pick a preset」と聞かれますが、そのまま「Enter」キーをクリックして下さい。プロジェクト作成後は、まず作成したプロジェクトの配下へ移動します。
+
+![image](https://github.com/JungSungHo/Vue-Tutorial/assets/54012726/7dbf4514-d4d0-4f77-8b59-27e66c355fe9)
+
+![image](https://github.com/JungSungHo/Vue-Tutorial/assets/54012726/2cf7a8b7-42fe-4b44-9e12-f95ba8f18fa9)
+
+cd プロジェクト名
+以下コマンドでプロジェクトを起動します。
+
+```
+npm run serve
+```
+ブラウザで「http://localhost:8080/」にアクセスすると、プロジェクトの起動画面が表示されます。
+
+これでVue.jsのインストールは完了です。
