@@ -54,3 +54,5 @@ Vue.jsはSPAのようなWebアプリケーションの開発に適したライ�
 ※1. `SPA`は `Single Page Application`の略で、単一のページで全ての機能を完結できるタイプのWebアプリケーションのことです。
 
 SPAの代表例としてGoogle MapやFacebookがあげられます。
+
+参考URL：https://www.kagoya.jp/howto/it-glossary/develop/vue-js/
