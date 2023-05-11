@@ -36,4 +36,6 @@ npm run serve
 ```
 ブラウザで `http://localhost:8080/` にアクセスすると、プロジェクトの起動画面が表示されます。
 
+![image](https://github.com/JungSungHo/Vue-Tutorial/assets/54012726/5e7b772a-0337-4f5e-8bc3-0c2349ed9962)
+
 これでVue.jsのインストールは完了です。
