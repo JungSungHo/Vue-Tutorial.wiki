@@ -62,4 +62,5 @@ Vue.jsはSPAのようなWebアプリケーションの開発に適したライ�
 SPAの代表例としてGoogle MapやFacebookがあげられます。
 
 _参考URL1：https://www.kagoya.jp/howto/it-glossary/develop/vue-js/_
+
 _参考URL2：https://v2.ja.vuejs.org/v2/guide/_
