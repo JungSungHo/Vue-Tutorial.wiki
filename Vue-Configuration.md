@@ -4,6 +4,10 @@
   - [React Tutorialの環境設定](https://qiita.com/gumiTECH/items/4b82e4e3757f226df6b0)を参考する
 
 ### Vue.jsをインストールする
+  - vueをインストールします。コマンドプロンプトで以下コマンドを実行して下さい。
+```
+npm install vue
+```
 
   - 次にvue.jsの開発ツール「@vue/cli」をインストールします。コマンドプロンプトで以下コマンドを実行して下さい。
 ```
